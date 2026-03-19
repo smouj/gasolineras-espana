@@ -7,7 +7,7 @@
 
 Panel interactivo con los precios de carburantes de todas las gasolineras de España. Datos oficiales del **Ministerio para la Transición Ecológica y el Reto Demográfico**.
 
-![Captura del proyecto](https://via.placeholder.com/1200x600/0f172a/22d3ee?text=Gasolineras+España)
+<img width="1148" height="528" alt="image" src="https://github.com/user-attachments/assets/afea90c3-ab45-4356-a636-64506ec51823" />
 
 ## ✨ Características
 
